@@ -1,6 +1,8 @@
 import Image from "next/image";
 
 const phoneNumber = "992 704 054";
+const imageSrc = (src: string) =>
+  `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${src}`;
 
 const services = [
   {
@@ -51,28 +53,28 @@ const inspirations = [
   {
     title: "Cocinas",
     category: "Remodelación",
-    src: "/images/cocina-referencia.jpg",
+    src: imageSrc("/images/cocina-referencia.jpg"),
     alt: "Cocina moderna en tonos neutros con muebles oscuros y encimeras claras",
     className: "inspiration-wide",
   },
   {
     title: "Baños",
     category: "Remodelación",
-    src: "/images/bano-referencia.jpg",
+    src: imageSrc("/images/bano-referencia.jpg"),
     alt: "Baño contemporáneo con bañera, lavamanos y acabados claros",
     className: "",
   },
   {
     title: "Interiores",
     category: "Diseño de ambientes",
-    src: "/images/interiores-referencia.jpg",
+    src: imageSrc("/images/interiores-referencia.jpg"),
     alt: "Sala luminosa con muebles contemporáneos, plantas y ventanales",
     className: "",
   },
   {
     title: "Fachadas",
     category: "Mejoramiento exterior",
-    src: "/images/fachada-referencia.jpg",
+    src: imageSrc("/images/fachada-referencia.jpg"),
     alt: "Fachada contemporánea con revestimiento de madera y grandes ventanales",
     className: "inspiration-wide",
   },
@@ -243,7 +245,7 @@ export default function Home() {
           <div className="hero-scene">
             <Image
               className="hero-photo"
-              src="/images/interiores-referencia.jpg"
+              src={imageSrc("/images/interiores-referencia.jpg")}
               alt="Sala contemporánea con muebles y luz natural"
               fill
               priority
@@ -362,7 +364,7 @@ export default function Home() {
               <article className="accessibility-feature">
                 <figure className="accessibility-photo">
                   <Image
-                    src="/images/fachada-referencia.jpg"
+                    src={imageSrc("/images/fachada-referencia.jpg")}
                     alt="Vivienda contemporánea con fachada de madera y grandes ventanales"
                     fill
                     sizes="(max-width: 700px) 100vw, 50vw"
@@ -387,7 +389,7 @@ export default function Home() {
               <article className="accessibility-feature">
                 <figure className="accessibility-photo">
                   <Image
-                    src="/images/bano-referencia.jpg"
+                    src={imageSrc("/images/bano-referencia.jpg")}
                     alt="Baño residencial con bañera y lavamanos"
                     fill
                     sizes="(max-width: 700px) 100vw, 50vw"
@@ -515,7 +517,7 @@ export default function Home() {
               <div className="about-image-frame">
                 <Image
                   className="about-photo"
-                  src="/images/fachada-referencia.jpg"
+                  src={imageSrc("/images/fachada-referencia.jpg")}
                   alt="Casa contemporánea con fachada de madera y ventanales amplios"
                   fill
                   sizes="(max-width: 700px) 100vw, 46vw"
